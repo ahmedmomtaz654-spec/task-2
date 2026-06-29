@@ -1,0 +1,12 @@
+body{
+    background-image: url(WhatsApp\ Image\ 2026-06-29\ at\ 12.58.03\ PM.jpeg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width:50% ;
+}
+
+h1{
+    color: brown;
+ display: inline-block;
+    border-bottom: 2px solid rgb(0, 204, 255);
+}
